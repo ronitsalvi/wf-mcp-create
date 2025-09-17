@@ -1,0 +1,40 @@
+# MCP Workflow Builder Python Dependencies
+
+# FastMCP Framework
+mcp
+fastmcp
+
+# HTTP Requests
+requests>=2.31.0
+
+# Data Validation
+pydantic>=2.0.0
+
+# JSON Processing
+jsonschema>=4.0.0
+
+# Async Support
+asyncio-pool>=0.6.0
+
+# Logging
+structlog>=23.0.0
+
+# Development Dependencies (Optional)
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+pytest-mock>=3.10.0
+
+# Type Checking (Optional)
+mypy>=1.0.0
+types-requests>=2.31.0
+
+# Code Formatting (Optional) 
+black>=23.0.0
+isort>=5.12.0
+
+# Environment Variables (Optional)
+python-dotenv>=1.0.0
+
+# CLI Dependencies
+click>=8.0.0
+rich>=13.0.0

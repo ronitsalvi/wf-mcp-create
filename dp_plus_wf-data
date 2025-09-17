@@ -1,0 +1,3462 @@
+{
+  "dynamicProperties": {
+    "invitees#p": {
+        "attributeRef": "invitees",
+        "v": true,
+        "e": true,
+        "m": false,
+        "type": "CONTAINER"
+    },
+    "invitees": {
+        "setSigningOrder#p": {
+            "attributeRef": "invitees/setSigningOrder",
+            "v": true,
+            "e": true,
+            "m": false,
+            "type": "TOGGLE"
+        },
+        "preventChangesToSigningOrder#p": {
+            "attributeRef": "invitees/preventChangesToSigningOrder",
+            "v": true,
+            "e": true,
+            "m": false,
+            "type": "TOGGLE"
+        },
+        "inviteeCards#p": {
+            "attributeRef": "invitees/inviteeCards",
+            "v": true,
+            "e": true,
+            "m": false,
+            "type": "INVITEE_LIST"
+        },
+        "inviteeCards": [
+            {
+                "inviteeCard#p": {
+                    "attributeRef": "invitees/inviteeCards/0/inviteeCard",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "INVITEE_CARD"
+                },
+                "inviteeCard": {
+                    "inviteeType#p": {
+                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeType",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "DROPDOWN"
+                    },
+                    "inviteeGroupName#p": {
+                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeGroupName",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "TEXT_INPUT"
+                    },
+                    "inviteeDetails#p": {
+                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeDetails",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "CONTAINER_LIST"
+                    },
+                    "inviteeDetails": [
+                        {
+                            "inviteeName#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeDetails/0/inviteeName",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TEXT_INPUT"
+                            },
+                            "inviteeLabel#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeDetails/0/inviteeLabel",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TEXT_INPUT"
+                            },
+                            "inviteeEmail#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeDetails/0/inviteeEmail",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TEXT_INPUT"
+                            },
+                            "inviteeNumber#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeDetails/0/inviteeNumber",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TEXT_INPUT"
+                            },
+                            "deleteGroupInvitee#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "BUTTON"
+                            }
+                        }
+                    ],
+                    "inviteeGroupThreshold#p": {
+                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeGroupThreshold",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "DROPDOWN"
+                    },
+                    "addGroupInvitee#p": {
+                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeDetails",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "BUTTON"
+                    },
+                    "combinations#p": {
+                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "CONTAINER_LIST"
+                    },
+                    "combinations": [
+                        {
+                            "combinationSettings#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "combinationSettings": {
+                                "esignTypes#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CONTAINER"
+                                },
+                                "esignTypes": {
+                                    "aadharEsign#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "ACCORDION"
+                                    },
+                                    "aadharEsign": {
+                                        "aadharEsignEnabled#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/aadharEsignEnabled",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "ACCORDION_HEADER"
+                                        },
+                                        "addharEsignConfig#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "CONTAINER"
+                                        },
+                                        "addharEsignConfig": {
+                                            "aadhaarOtp#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig/aadhaarOtp",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "aadhaarBio#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig/aadhaarBio",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "aadhaarIris#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig/aadhaarIris",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "aadhaarFace#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig/aadhaarFace",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "aadhaarSetMaxRetryAttempts#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig/aadhaarSetMaxRetryAttempts",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "aadhaarMaxRetryAttempts#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig/aadhaarMaxRetryAttempts",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "DROPDOWN"
+                                            },
+                                            "aadhaarVerifyCertificateDetails#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig/aadhaarVerifyCertificateDetails",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "aadhaarVerifyName#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig/aadhaarVerifyName",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "TOGGLE"
+                                            },
+                                            "aadhaarSmartNameVerifySection#p": {
+                                                "attributeRef": "",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CONTAINER"
+                                            },
+                                            "aadhaarSmartNameVerifySection": {
+                                                "aadhaarSmartNameVerify#p": {
+                                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig/aadhaarSmartNameVerify",
+                                                    "v": true,
+                                                    "e": true,
+                                                    "m": false,
+                                                    "type": "TOGGLE"
+                                                }
+                                            },
+                                            "aadhaarVerifyYob#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig/aadhaarVerifyYob",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "TEXT_INPUT"
+                                            },
+                                            "aadhaarVerifyState#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig/aadhaarVerifyState",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "TEXT_INPUT"
+                                            },
+                                            "aadhaarVerifyPincode#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig/aadhaarVerifyPincode",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "TEXT_INPUT"
+                                            },
+                                            "aadhaarVerifyGender#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/aadharEsign/addharEsignConfig/aadhaarVerifyGender",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "DROPDOWN"
+                                            }
+                                        }
+                                    },
+                                    "virtualEsign#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/virtualEsign",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "ACCORDION"
+                                    },
+                                    "virtualEsign": {
+                                        "virtualEsignEnabled#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/virtualEsign/virtualEsignEnabled",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "ACCORDION_HEADER"
+                                        },
+                                        "virtualEsignConfig#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/virtualEsign/virtualEsignConfig",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "CONTAINER"
+                                        },
+                                        "virtualEsignConfig": {
+                                            "virtualDrawSignature#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/virtualEsign/virtualEsignConfig/virtualDrawSignature",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "virtualSelect#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/virtualEsign/virtualEsignConfig/virtualSelect",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "virtualFingerprint#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/virtualEsign/virtualEsignConfig/virtualFingerprint",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "virtualSignUpload#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/virtualEsign/virtualEsignConfig/virtualSignUpload",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            }
+                                        }
+                                    },
+                                    "dscToken#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/dscToken",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "ACCORDION"
+                                    },
+                                    "dscToken": {
+                                        "enableDscToken#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/dscToken/enableDscToken",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "ACCORDION_HEADER"
+                                        },
+                                        "dscTokenConfig#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/dscToken/dscTokenConfig",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "CONTAINER"
+                                        },
+                                        "dscTokenConfig": {
+                                            "dscVerifyCertificateDetails#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/dscToken/dscTokenConfig/dscVerifyCertificateDetails",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "dscVerifyName#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/dscToken/dscTokenConfig/dscVerifyName",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "dscSmartNameVerify#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/dscToken/dscTokenConfig/dscSmartNameVerify",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "dscVerifyPincode#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/dscToken/dscTokenConfig/dscVerifyPincode",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "TEXT_INPUT"
+                                            },
+                                            "dscVerifyState#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/dscToken/dscTokenConfig/dscVerifyState",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "TEXT_INPUT"
+                                            }
+                                        }
+                                    },
+                                    "automatedEsign#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/automatedEsign",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "ACCORDION"
+                                    },
+                                    "automatedEsign": {
+                                        "enableAutomatedSign#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/automatedEsign/enableAutomatedSign",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "ACCORDION_HEADER"
+                                        },
+                                        "automatedSignConfig#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/automatedEsign/automatedSignConfig",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "CONTAINER"
+                                        },
+                                        "automatedSignConfig": {
+                                            "automatedSignProfile#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/automatedEsign/automatedSignConfig/automatedSignProfile",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "DROPDOWN"
+                                            },
+                                            "automatedSignPassword#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/automatedEsign/automatedSignConfig/automatedSignPassword",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "TEXT_INPUT"
+                                            }
+                                        }
+                                    },
+                                    "docSign#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/docSign",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "CONTAINER"
+                                    },
+                                    "docSign": {
+                                        "enableDocSigner#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/docSign/enableDocSigner",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "TOGGLE"
+                                        }
+                                    },
+                                    "cloudDsc#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "ACCORDION"
+                                    },
+                                    "cloudDsc": {
+                                        "enableCloudDsc#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/enableCloudDsc",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "ACCORDION_HEADER"
+                                        },
+                                        "cloudDscConfig#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/cloudDscConfig",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "CONTAINER"
+                                        },
+                                        "cloudDscConfig": {
+                                            "cloudDscFixSignerIdSection#p": {
+                                                "attributeRef": "",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CONTAINER"
+                                            },
+                                            "cloudDscFixSignerIdSection": {
+                                                "cloudDscFixSignerId#p": {
+                                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/cloudDscConfig/cloudDscFixSignerId",
+                                                    "v": true,
+                                                    "e": true,
+                                                    "m": false,
+                                                    "type": "RADIO_GROUP"
+                                                },
+                                                "cloudDscSignerIdMobileNumber#p": {
+                                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/cloudDscConfig/cloudDscSignerIdMobileNumber",
+                                                    "v": true,
+                                                    "e": true,
+                                                    "m": false,
+                                                    "type": "TEXT_INPUT"
+                                                },
+                                                "cloudDscSignerIdPan#p": {
+                                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/cloudDscConfig/cloudDscSignerIdPan",
+                                                    "v": true,
+                                                    "e": true,
+                                                    "m": false,
+                                                    "type": "TEXT_INPUT"
+                                                },
+                                                "cloudDscSignerIdInput#p": {
+                                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/cloudDscConfig/cloudDscSignerIdInput",
+                                                    "v": true,
+                                                    "e": true,
+                                                    "m": false,
+                                                    "type": "TEXT_INPUT"
+                                                }
+                                            },
+                                            "cloudDscFixSignerId#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/cloudDscConfig/cloudDscFixSignerId",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "RADIO_GROUP"
+                                            },
+                                            "cloudDscVerifyCertificateDetails#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/cloudDscConfig/cloudDscVerifyCertificateDetails",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "cloudDscVerifyName#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/cloudDscConfig/cloudDscVerifyName",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "TOGGLE"
+                                            },
+                                            "cloudDscSmartNameVerifySection#p": {
+                                                "attributeRef": "",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CONTAINER"
+                                            },
+                                            "cloudDscSmartNameVerifySection": {
+                                                "cloudDscSmartNameVerify#p": {
+                                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/cloudDscConfig/cloudDscSmartNameVerify",
+                                                    "v": true,
+                                                    "e": true,
+                                                    "m": false,
+                                                    "type": "TOGGLE"
+                                                }
+                                            },
+                                            "cloudDscVerifyYob#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/cloudDscConfig/cloudDscVerifyYob",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "TEXT_INPUT"
+                                            },
+                                            "cloudDscVerifyState#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/cloudDscConfig/cloudDscVerifyState",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "TEXT_INPUT"
+                                            },
+                                            "cloudDscVerifyPincode#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/cloudDscConfig/cloudDscVerifyPincode",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "TEXT_INPUT"
+                                            },
+                                            "cloudDscVerifyGender#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/cloudDsc/cloudDscConfig/cloudDscVerifyGender",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "DROPDOWN"
+                                            }
+                                        }
+                                    },
+                                    "quickSign#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/quickSign",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "ACCORDION"
+                                    },
+                                    "quickSign": {
+                                        "enableQuickSign#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/quickSign/enableQuickSign",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "ACCORDION_HEADER"
+                                        },
+                                        "quickSignConfig#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/quickSign/quickSignConfig",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "CONTAINER"
+                                        },
+                                        "quickSignConfig": {
+                                            "quickSignDraw#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/quickSign/quickSignConfig/quickSignDraw",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "quickSignAutoGenerate#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/quickSign/quickSignConfig/quickSignAutoGenerate",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "quickSignFingerprint#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/quickSign/quickSignConfig/quickSignFingerprint",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "quickSignUpload#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/quickSign/quickSignConfig/quickSignUpload",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            }
+                                        }
+                                    },
+                                    "visualSign#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/visualSign",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "ACCORDION"
+                                    },
+                                    "visualSign": {
+                                        "enableVisualSign#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/visualSign/enableVisualSign",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "ACCORDION_HEADER"
+                                        },
+                                        "visualSignConfig#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/visualSign/visualSignConfig",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "CONTAINER"
+                                        },
+                                        "visualSignConfig": {
+                                            "visualSignDraw#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/visualSign/visualSignConfig/visualSignDraw",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "visualSignAutoGenerate#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/visualSign/visualSignConfig/visualSignAutoGenerate",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "visualSignFingerprint#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/visualSign/visualSignConfig/visualSignFingerprint",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            },
+                                            "visualSignUpload#p": {
+                                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/esignTypes/visualSign/visualSignConfig/visualSignUpload",
+                                                "v": true,
+                                                "e": true,
+                                                "m": false,
+                                                "type": "CHECKBOX"
+                                            }
+                                        }
+                                    }
+                                },
+                                "eSignPrioritisation#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/eSignPrioritisation",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CONTAINER"
+                                },
+                                "eSignPrioritisation": {
+                                    "prioritiseAadhaarForInvitee#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/eSignPrioritisation/prioritiseAadhaarForInvitee",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "TOGGLE"
+                                    },
+                                    "orderLevelRetryCount#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/eSignPrioritisation/orderLevelRetryCount",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "CHECKBOX"
+                                    },
+                                    "prioritisationOtpRetryAttempts#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/eSignPrioritisation/prioritisationOtpRetryAttempts",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "DROPDOWN"
+                                    },
+                                    "prioritisationOtpOrder#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/eSignPrioritisation/prioritisationOtpOrder",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "DROPDOWN"
+                                    },
+                                    "prioritisationBioRetryAttempts#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/eSignPrioritisation/prioritisationBioRetryAttempts",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "DROPDOWN"
+                                    },
+                                    "prioritisationBioOrder#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/eSignPrioritisation/prioritisationBioOrder",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "DROPDOWN"
+                                    },
+                                    "prioritisationIrisRetryAttempts#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/eSignPrioritisation/prioritisationIrisRetryAttempts",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "DROPDOWN"
+                                    },
+                                    "prioritisationIrisOrder#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/eSignPrioritisation/prioritisationIrisOrder",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "DROPDOWN"
+                                    },
+                                    "prioritisationFaceAuthRetryAttempts#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/eSignPrioritisation/prioritisationFaceAuthRetryAttempts",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "DROPDOWN"
+                                    },
+                                    "prioritisationFaceAuthOrder#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/eSignPrioritisation/prioritisationFaceAuthOrder",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "DROPDOWN"
+                                    }
+                                },
+                                "signatureAppearance#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/signatureAppearance",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CONTAINER"
+                                },
+                                "signatureAppearance": {
+                                    "allowEditingNameInSigningJourney#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/signatureAppearance/allowEditingNameInSigningJourney",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "TOGGLE"
+                                    },
+                                    "displayNameInSignatureAppearances#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/signatureAppearance/displayNameInSignatureAppearances",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "TOGGLE"
+                                    },
+                                    "requireOrgSealSection#p": {
+                                        "attributeRef": "",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "CONTAINER"
+                                    },
+                                    "requireOrgSealSection": {
+                                        "requireOrgSeal#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/signatureAppearance/requireOrgSeal",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "TOGGLE"
+                                        },
+                                        "orgNameInSeal#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/signatureAppearance/orgNameInSeal",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "TEXT_INPUT"
+                                        },
+                                        "orgSealType#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/signatureAppearance/orgSealType",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "RADIO_GROUP"
+                                        }
+                                    }
+                                },
+                                "webhooks#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/webhooks",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CONTAINER"
+                                },
+                                "webhooks": {
+                                    "successWebhook#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/webhooks/successWebhook",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "TEXT_INPUT"
+                                    },
+                                    "errorWebhook#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/webhooks/errorWebhook",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "TEXT_INPUT"
+                                    },
+                                    "webhookVersion#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/webhooks/webhookVersion",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "DROPDOWN"
+                                    },
+                                    "webhookProfileId#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/webhooks/webhookProfileId",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "TEXT_INPUT"
+                                    }
+                                },
+                                "customConsents#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/customConsents",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CONTAINER"
+                                },
+                                "customConsents": {
+                                    "enableCustomConsent#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/customConsents/enableCustomConsent",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "TOGGLE"
+                                    },
+                                    "customConsentInput#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/customConsents/customConsentInput",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "TEXT_INPUT"
+                                    }
+                                },
+                                "paymentCollect#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/paymentCollect",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CONTAINER"
+                                },
+                                "paymentCollect": {
+                                    "enablePaymentCollect#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/paymentCollect/enablePaymentCollect",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "TOGGLE"
+                                    },
+                                    "paymentProfile#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/paymentCollect/paymentProfile",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "DROPDOWN"
+                                    },
+                                    "paymentAmount#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/paymentCollect/paymentAmount",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "TEXT_INPUT"
+                                    },
+                                    "customMessagePaymentPage#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/combinationSettings/paymentCollect/customMessagePaymentPage",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "TEXT_INPUT"
+                                    }
+                                }
+                            },
+                            "assignDocument#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "BUTTON"
+                            },
+                            "assignedDocuments#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/assignedDocuments",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "MODAL"
+                            },
+                            "assignedDocuments": {
+                                "assignDocumentCheckboxes#p": {
+                                    "attributeRef": "",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CHECKBOX_GROUP"
+                                },
+                                "assignDocumentCheckboxes": [
+                                    {
+                                        "role#p": {
+                                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/combinations/0/assignedDocuments/0/role",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "RADIO_GROUP"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ],
+                    "inviteeSettings#p": {
+                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "CONTAINER"
+                    },
+                    "inviteeSettings": {
+                        "manageInviteInteractions#p": {
+                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "manageInviteInteractions": {
+                            "baseUrl#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/baseUrl",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TEXT_INPUT"
+                            },
+                            "redirectUrl#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/redirectUrl",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TEXT_INPUT"
+                            },
+                            "enableSupportingDoc#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/enableSupportingDoc",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "supportingDoc#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER_LIST"
+                            },
+                            "supportingDoc": [
+                                {
+                                    "supportingDocName#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/supportingDoc/0/supportingDocName",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "TEXT_INPUT"
+                                    },
+                                    "supportingDocFormat#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/supportingDoc/0/supportingDocFormat",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "DROPDOWN"
+                                    },
+                                    "supportingDocSize#p": {
+                                        "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/supportingDoc/0/supportingDocSize",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "TEXT_INPUT"
+                                    },
+                                    "deleteSupportingDoc#p": {
+                                        "attributeRef": "",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "BUTTON"
+                                    }
+                                }
+                            ],
+                            "addSupportingDocument#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "BUTTON"
+                            },
+                            "allowViewingSupportingDocs#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/supportingDoc/allowViewingSupportingDocs",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "enableRejectionSection#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "enableRejectionSection": {
+                                "enableRejection#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/enableRejection",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TOGGLE"
+                                },
+                                "enforceRejectionMessage#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/enforceRejectionMessage",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CHECKBOX"
+                                }
+                            },
+                            "enableCustomMessageSection#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "enableCustomMessageSection": {
+                                "enableCustomMessage#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/enableCustomMessage",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TOGGLE"
+                                },
+                                "customMessageInput#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/customMessageInput",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                }
+                            },
+                            "enableWelcomeScreenSection#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "enableWelcomeScreenSection": {
+                                "enableWelcomeScreen#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/enableWelcomeScreen",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TOGGLE"
+                                },
+                                "welcomeScreenProfile#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/welcomeScreenProfile",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "DROPDOWN"
+                                }
+                            },
+                            "enableLocalLanguageSection#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "enableLocalLanguageSection": {
+                                "enableLocalLanguage#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/enableLocalLanguage",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TOGGLE"
+                                },
+                                "languageDefaultVsSignerSelect#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/languageDefaultVsSignerSelect",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "RADIO_GROUP"
+                                },
+                                "localLanguageChooseDefault#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/manageInviteInteractions/localLanguageChooseDefault",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "DROPDOWN"
+                                }
+                            }
+                        },
+                        "securityOptions#p": {
+                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "securityOptions": {
+                            "oneFa#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/oneFa",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "twoFa#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/twoFa",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "enableGpsSection#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "enableGpsSection": {
+                                "enableGps#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/enableGps",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TOGGLE"
+                                },
+                                "gpsEnableAccuracyBasedRestriction#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/gpsEnableAccuracyBasedRestriction",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CHECKBOX"
+                                },
+                                "gpsAccuracyThreshold#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/gpsAccuracyThreshold",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "gpsEnableLocationBasedRestrictions#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/gpsEnableLocationBasedRestrictions",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CHECKBOX"
+                                },
+                                "gpsLocationLatitude#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/gpsLocationLatitude",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "gpsLocationLongitude#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/gpsLocationLongitude",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "gpsLocationPermissibleRadius#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/gpsLocationPermissibleRadius",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                }
+                            },
+                            "enableFaceCaptureSection#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "enableFaceCaptureSection": {
+                                "faceCapture#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/faceCapture",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TOGGLE"
+                                },
+                                "faceCaptureLiveliness#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/faceCaptureLiveliness",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CHECKBOX"
+                                },
+                                "smartUserLiveliness#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/smartUserLiveliness",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "RADIO_GROUP"
+                                },
+                                "smartUserLivelinessRetryAttempts#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/smartUserLivelinessRetryAttempts",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "DROPDOWN"
+                                },
+                                "faceCaptureMatch#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/faceCaptureMatch",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CHECKBOX"
+                                },
+                                "faceMatchImage#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/faceMatchImage",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "FILE_UPLOAD"
+                                },
+                                "faceMatchRetryAttempts#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/faceMatchRetryAttempts",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "DROPDOWN"
+                                }
+                            },
+                            "docDownloadLinkWithOtp#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/docDownloadLinkWithOtp",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "maskContactDetailsSection#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "maskContactDetailsSection": {
+                                "maskContactDetails#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/securityOptions/maskContactDetails",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TOGGLE"
+                                }
+                            }
+                        },
+                        "notifications#p": {
+                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/notifications",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "notifications": {
+                            "enableSmsNotifications#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/notifications/enableSmsNotifications",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "enableEmailNotifications#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/notifications/enableEmailNotifications",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "enableWhatsappNotifications#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/notifications/enableWhatsappNotifications",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            }
+                        },
+                        "reviewer#p": {
+                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/reviewer",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "reviewer": {
+                            "reviewerResponseInAuditTrailSection#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "reviewerResponseInAuditTrailSection": {
+                                "reviewerResponseInAuditTrail#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/reviewer/reviewerResponseInAuditTrail",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TOGGLE"
+                                }
+                            },
+                            "requireOtpForReviewSection#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "requireOtpForReviewSection": {
+                                "requireOtpForReview#p": {
+                                    "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/reviewer/requireOtpForReview",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TOGGLE"
+                                }
+                            }
+                        },
+                        "contactBook#p": {
+                            "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/contactBook",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "contactBook": {
+                            "addInviteeToContactBook#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/contactBook/addInviteeToContactBook",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "inviteeLabel#p": {
+                                "attributeRef": "invitees/inviteeCards/0/inviteeCard/inviteeSettings/contactBook/inviteeLabel",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TEXT_INPUT"
+                            }
+                        }
+                    }
+                }
+            }
+        ],
+        "addInvitee#p": {
+            "attributeRef": "",
+            "v": true,
+            "e": true,
+            "m": false,
+            "type": "BUTTON"
+        },
+        "addCC#p": {
+            "attributeRef": "",
+            "v": true,
+            "e": true,
+            "m": false,
+            "type": "BUTTON"
+        },
+        "inviteeCCCards#p": {
+            "attributeRef": "invitees/inviteeCCCards",
+            "v": true,
+            "e": true,
+            "m": false,
+            "type": "INVITEE_LIST"
+        },
+        "inviteeCCCards": {
+            "inviteeCCCard#p": {
+                "attributeRef": "invitees/inviteeCCCards/inviteeCCCard",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "INVITEE_CARD"
+            },
+            "inviteeCCCard": {
+                "ccName#p": {
+                    "attributeRef": "invitees/inviteeCCCards/inviteeCCCard/ccName",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                },
+                "ccEmail#p": {
+                    "attributeRef": "invitees/inviteeCCCards/inviteeCCCard/ccEmail",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                },
+                "ccSettings#p": {
+                    "attributeRef": "invitees/inviteeCCCards/inviteeCCCard/ccSettings",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "INVITEE_SETTINGS_CONTAINER"
+                },
+                "ccSettings": {
+                    "emailNotifications#p": {
+                        "attributeRef": "",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "CONTAINER"
+                    },
+                    "emailNotifications": {
+                        "ccInvitationNotificationsSection#p": {
+                            "attributeRef": "",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "ccInvitationNotificationsSection": {
+                            "ccInvitationNotifications#p": {
+                                "attributeRef": "invitees/inviteeCCCards/inviteeCCCard/ccSettings/ccInvitationNotifications",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            }
+                        },
+                        "ccSigningNotifications#p": {
+                            "attributeRef": "invitees/inviteeCCCards/inviteeCCCard/ccSettings/ccSigningNotifications",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TOGGLE"
+                        },
+                        "ccCompletionNotificationsSection#p": {
+                            "attributeRef": "",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "ccCompletionNotificationsSection": {
+                            "ccCompletionNotifications#p": {
+                                "attributeRef": "invitees/inviteeCCCards/inviteeCCCard/ccSettings/ccCompletionNotifications",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            }
+                        },
+                        "ccFailureNotificationsSection#p": {
+                            "attributeRef": "",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "ccFailureNotificationsSection": {
+                            "ccFailureNotifications#p": {
+                                "attributeRef": "invitees/inviteeCCCards/inviteeCCCard/ccSettings/ccFailureNotifications",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            }
+                        },
+                        "ccSendSigningLink#p": {
+                            "attributeRef": "invitees/inviteeCCCards/inviteeCCCard/ccSettings/ccSendSigningLink",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TOGGLE"
+                        },
+                        "ccShareDocumentAndAuditTrail#p": {
+                            "attributeRef": "invitees/inviteeCCCards/inviteeCCCard/ccSettings/ccShareDocumentAndAuditTrail",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TOGGLE"
+                        },
+                        "ccRecordDetailsInAuditTrail#p": {
+                            "attributeRef": "invitees/inviteeCCCards/inviteeCCCard/ccSettings/ccRecordDetailsInAuditTrail",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TOGGLE"
+                        },
+                        "ccAddInviteeToContactBookSection#p": {
+                            "attributeRef": "",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "ccAddInviteeToContactBookSection": {
+                            "ccAddInviteeToContactBook#p": {
+                                "attributeRef": "invitees/inviteeCCCards/inviteeCCCard/ccSettings/ccAddInviteeToContactBook",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "ccInviteeLabel#p": {
+                                "attributeRef": "invitees/inviteeCCCards/inviteeCCCard/ccSettings/ccInviteeLabel",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TEXT_INPUT"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "documents#p": {
+        "attributeRef": "documents",
+        "v": true,
+        "e": true,
+        "m": false,
+        "type": "TAB_LIST"
+    },
+    "documents": [
+        {
+            "uploadDocumentEnabled#p": {
+                "attributeRef": "",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "FILE_UPLOAD"
+            },
+            "selectTemplateSection#p": {
+                "attributeRef": "",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "CONTAINER"
+            },
+            "selectTemplateSection": {
+                "selectTemplateEnabled#p": {
+                    "attributeRef": "",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "BUTTON"
+                }
+            },
+            "subDocuments#p": {
+                "attributeRef": "documents/0/subDocuments",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "SUB_DOCUMENTS_LIST"
+            },
+            "documentName#p": {
+                "attributeRef": "documents/0/documentName",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "TEXT_INPUT"
+            },
+            "irn#p": {
+                "attributeRef": "documents/0/irn",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "TEXT_INPUT"
+            },
+            "documentFolder#p": {
+                "attributeRef": "documents/0/documentFolder",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "CONTAINER"
+            },
+            "documentFolder": {
+                "folderName#p": {
+                    "attributeRef": "documents/0/documentFolder/folderName",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                }
+            },
+            "neslSection#p": {
+                "attributeRef": "",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "CONTAINER"
+            },
+            "neslSection": {
+                "neslEnabled#p": {
+                    "attributeRef": "documents/0/nesl/neslEnabled",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TOGGLE"
+                },
+                "totalNeslSigners#p": {
+                    "attributeRef": "documents/0/nesl/totalNeslSigners",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                },
+                "totalNeslStamps#p": {
+                    "attributeRef": "documents/0/nesl/totalNeslStamps",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                },
+                "totalNeslSecurities#p": {
+                    "attributeRef": "documents/0/nesl/totalNeslSecurities",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                },
+                "totalNeslParties#p": {
+                    "attributeRef": "documents/0/nesl/totalNeslParties",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                },
+                "ebgSection#p": {
+                    "attributeRef": "",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CONTAINER"
+                },
+                "ebgSection": {
+                    "ebgEnabled#p": {
+                        "attributeRef": "documents/0/nesl/ebgEnabled",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "TOGGLE"
+                    }
+                },
+                "stampsPerSubDocument#p": {
+                    "attributeRef": "documents/0/nesl/stampsPerSubDocument",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TOGGLE"
+                },
+                "subDocumentsTable#p": {
+                    "attributeRef": "documents/0/subDocuments",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TABLE"
+                }
+            },
+            "stampsSection#p": {
+                "attributeRef": "",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "CONTAINER"
+            },
+            "stampsSection": {
+                "stampEnabled#p": {
+                    "attributeRef": "documents/0/stamps/stampEnabled",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TOGGLE"
+                },
+                "mergedDocumentStamp#p": {
+                    "attributeRef": "documents/0/stamps/mergedDocumentStamp",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "RADIO_GROUP"
+                },
+                "stampSeries#p": {
+                    "attributeRef": "documents/0/stamps/stampSeries",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CONTAINER"
+                },
+                "stampSeries": {
+                    "stampSeriesEnabled#p": {
+                        "attributeRef": "documents/0/stamps/stampSeries/stampSeriesEnabled",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "TOGGLE"
+                    },
+                    "seriesConfig#p": {
+                        "attributeRef": "documents/0/stamps/stampSeries/seriesConfig",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "CONTAINER_LIST"
+                    },
+                    "seriesConfig": [
+                        {
+                            "stampSeriesId#p": {
+                                "attributeRef": "documents/0/stamps/stampSeries/seriesConfig/0/stampSeriesId",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "DROPDOWN"
+                            },
+                            "stampQuantities#p": {
+                                "attributeRef": "documents/0/stamps/stampSeries/seriesConfig/0/stampQuantities",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "INPUT_NUMBER"
+                            },
+                            "deleteStampSeries#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "BUTTON"
+                            }
+                        }
+                    ],
+                    "addSeriesConfig#p": {
+                        "attributeRef": "documents/0/stamps/stampSeries/seriesConfig",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "BUTTON"
+                    }
+                },
+                "stampGroup#p": {
+                    "attributeRef": "documents/0/stamps/stampGroup",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CONTAINER"
+                },
+                "stampGroup": {
+                    "stampGroupEnabled#p": {
+                        "attributeRef": "documents/0/stamps/stampGroup/stampGroupEnabled",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "TOGGLE"
+                    },
+                    "groupConfigContainer#p": {
+                        "attributeRef": "",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "CONTAINER"
+                    },
+                    "groupConfigContainer": {
+                        "stampGroupId#p": {
+                            "attributeRef": "documents/0/stamps/stampGroup/stampGroupId",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "DROPDOWN"
+                        },
+                        "stampGroupAmount#p": {
+                            "attributeRef": "documents/0/stamps/stampGroup/stampGroupAmount",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "INPUT_NUMBER"
+                        }
+                    }
+                },
+                "revenueStamp#p": {
+                    "attributeRef": "documents/0/stamps/revenueStamp",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CONTAINER"
+                },
+                "revenueStamp": {
+                    "revenueStampEnabled#p": {
+                        "attributeRef": "documents/0/stamps/revenueStamp/revenueStampEnabled",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "TOGGLE"
+                    },
+                    "revenueConfigContainer#p": {
+                        "attributeRef": "",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "CONTAINER"
+                    },
+                    "revenueConfigContainer": {
+                        "revenueStampId#p": {
+                            "attributeRef": "documents/0/stamps/revenueStamp/revenueStampId",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "DROPDOWN"
+                        },
+                        "revenueStampQuantity#p": {
+                            "attributeRef": "documents/0/stamps/revenueStamp/revenueStampQuantity",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "INPUT_NUMBER"
+                        }
+                    }
+                },
+                "stampUpload#p": {
+                    "attributeRef": "documents/0/stamps/stampUpload",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CONTAINER"
+                },
+                "stampUpload": {
+                    "stampUploadEnabled#p": {
+                        "attributeRef": "documents/0/stamps/stampUpload/stampUploadEnabled",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "TOGGLE"
+                    },
+                    "stampUpload#p": {
+                        "attributeRef": "documents/0/stamps/stampUpload/stampUpload",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "CONTAINER"
+                    },
+                    "stampUpload": {
+                        "stampUploadState#p": {
+                            "attributeRef": "documents/0/stamps/stampUpload/stampUpload/stampUploadState",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TEXT_INPUT"
+                        },
+                        "stampUploadDenomination#p": {
+                            "attributeRef": "documents/0/stamps/stampUpload/stampUpload/stampUploadDenomination",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TEXT_INPUT"
+                        },
+                        "stampUploadFirstPartyName#p": {
+                            "attributeRef": "documents/0/stamps/stampUpload/stampUpload/stampUploadFirstPartyName",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TEXT_INPUT"
+                        },
+                        "stampUploadSecondPartyName#p": {
+                            "attributeRef": "documents/0/stamps/stampUpload/stampUpload/stampUploadSecondPartyName",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TEXT_INPUT"
+                        },
+                        "stampUploadSerialNumber#p": {
+                            "attributeRef": "documents/0/stamps/stampUpload/stampUpload/stampUploadSerialNumber",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TEXT_INPUT"
+                        },
+                        "stampUploadedFile#p": {
+                            "attributeRef": "documents/0/stamps/stampUpload/stampUpload/stampUploadedFile",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "FILE_UPLOAD"
+                        }
+                    }
+                },
+                "subDocumentsStamping#p": {
+                    "attributeRef": "documents/0/subDocuments",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CONTAINER_LIST"
+                },
+                "subDocumentsStamping": [
+                    {
+                        "fileName#p": {
+                            "attributeRef": "documents/0/subDocuments/0/fileName",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "SUB_TEXT"
+                        },
+                        "stampSeries#p": {
+                            "attributeRef": "documents/0/subDocuments/0/stampSeries",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "stampSeries": {
+                            "stampSeriesEnabled#p": {
+                                "attributeRef": "documents/0/subDocuments/0/stampSeries/stampSeriesEnabled",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "seriesConfigContainer#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "seriesConfigContainer": {
+                                "seriesConfig#p": {
+                                    "attributeRef": "documents/0/subDocuments/0/stampSeries/seriesConfig",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CONTAINER_LIST"
+                                },
+                                "seriesConfig": [
+                                    {
+                                        "stampSeriesId#p": {
+                                            "attributeRef": "documents/0/subDocuments/0/stampSeries/seriesConfig/0/stampSeriesId",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "DROPDOWN"
+                                        },
+                                        "stampQuantities#p": {
+                                            "attributeRef": "documents/0/subDocuments/0/stampSeries/seriesConfig/0/stampQuantities",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "INPUT_NUMBER"
+                                        },
+                                        "deleteStampSeries#p": {
+                                            "attributeRef": "",
+                                            "v": true,
+                                            "e": true,
+                                            "m": false,
+                                            "type": "BUTTON"
+                                        }
+                                    }
+                                ],
+                                "addSeriesConfig#p": {
+                                    "attributeRef": "documents/0/subDocuments/0/stampSeries/seriesConfig",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "BUTTON"
+                                }
+                            }
+                        },
+                        "stampGroup#p": {
+                            "attributeRef": "documents/0/subDocuments/0/stampGroup",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "stampGroup": {
+                            "stampGroupEnabled#p": {
+                                "attributeRef": "documents/0/subDocuments/0/stampGroup/stampGroupEnabled",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "groupConfigContainer#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "groupConfigContainer": {
+                                "stampGroupId#p": {
+                                    "attributeRef": "documents/0/subDocuments/0/stampGroup/stampGroupId",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "DROPDOWN"
+                                },
+                                "stampGroupAmount#p": {
+                                    "attributeRef": "documents/0/subDocuments/0/stampGroup/stampGroupAmount",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "INPUT_NUMBER"
+                                }
+                            }
+                        },
+                        "revenueStamp#p": {
+                            "attributeRef": "documents/0/subDocuments/0/revenueStamp",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "revenueStamp": {
+                            "revenueStampEnabled#p": {
+                                "attributeRef": "documents/0/subDocuments/0/revenueStamp/revenueStampEnabled",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "revenueConfigContainer#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "revenueConfigContainer": {
+                                "revenueStampId#p": {
+                                    "attributeRef": "documents/0/subDocuments/0/revenueStamp/revenueStampId",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "DROPDOWN"
+                                },
+                                "revenueStampQuantity#p": {
+                                    "attributeRef": "documents/0/subDocuments/0/revenueStamp/revenueStampQuantity",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "INPUT_NUMBER"
+                                }
+                            }
+                        },
+                        "stampUpload#p": {
+                            "attributeRef": "documents/0/subDocuments/0/stampUpload",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "stampUpload": {
+                            "stampUploadEnabled#p": {
+                                "attributeRef": "documents/0/subDocuments/0/stampUpload/stampUploadEnabled",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "stampUploadConfigContainer#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "stampUploadConfigContainer": {
+                                "stampUploadState#p": {
+                                    "attributeRef": "documents/0/subDocuments/0/stampUpload/stampUploadState",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadDenomination#p": {
+                                    "attributeRef": "documents/0/subDocuments/0/stampUpload/stampUploadDenomination",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadFirstPartyName#p": {
+                                    "attributeRef": "documents/0/subDocuments/0/stampUpload/stampUploadFirstPartyName",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadSecondPartyName#p": {
+                                    "attributeRef": "documents/0/subDocuments/0/stampUpload/stampUploadSecondPartyName",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadSerialNumber#p": {
+                                    "attributeRef": "documents/0/subDocuments/0/stampUpload/stampUploadSerialNumber",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadedFile#p": {
+                                    "attributeRef": "documents/0/subDocuments/0/stampUpload/stampUploadedFile",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "FILE_UPLOAD"
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "fileName#p": {
+                            "attributeRef": "documents/0/subDocuments/1/fileName",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "SUB_TEXT"
+                        },
+                        "stampSeries#p": {
+                            "attributeRef": "documents/0/subDocuments/1/stampSeries",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "stampSeries": {
+                            "stampSeriesEnabled#p": {
+                                "attributeRef": "documents/0/subDocuments/1/stampSeries/stampSeriesEnabled",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "seriesConfigContainer#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "seriesConfigContainer": {
+                                "seriesConfig#p": {
+                                    "attributeRef": "documents/0/subDocuments/1/stampSeries/seriesConfig",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CONTAINER_LIST"
+                                },
+                                "seriesConfig": {
+                                    "stampSeriesId#p": {
+                                        "attributeRef": "documents/0/subDocuments/1/stampSeries/seriesConfig/stampSeriesId",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "DROPDOWN"
+                                    },
+                                    "stampQuantities#p": {
+                                        "attributeRef": "documents/0/subDocuments/1/stampSeries/seriesConfig/stampQuantities",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "INPUT_NUMBER"
+                                    },
+                                    "deleteStampSeries#p": {
+                                        "attributeRef": "",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "BUTTON"
+                                    }
+                                },
+                                "addSeriesConfig#p": {
+                                    "attributeRef": "documents/0/subDocuments/1/stampSeries/seriesConfig",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "BUTTON"
+                                }
+                            }
+                        },
+                        "stampGroup#p": {
+                            "attributeRef": "documents/0/subDocuments/1/stampGroup",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "stampGroup": {
+                            "stampGroupEnabled#p": {
+                                "attributeRef": "documents/0/subDocuments/1/stampGroup/stampGroupEnabled",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "groupConfigContainer#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "groupConfigContainer": {
+                                "stampGroupId#p": {
+                                    "attributeRef": "documents/0/subDocuments/1/stampGroup/stampGroupId",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "DROPDOWN"
+                                },
+                                "stampGroupAmount#p": {
+                                    "attributeRef": "documents/0/subDocuments/1/stampGroup/stampGroupAmount",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "INPUT_NUMBER"
+                                }
+                            }
+                        },
+                        "revenueStamp#p": {
+                            "attributeRef": "documents/0/subDocuments/1/revenueStamp",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "revenueStamp": {
+                            "revenueStampEnabled#p": {
+                                "attributeRef": "documents/0/subDocuments/1/revenueStamp/revenueStampEnabled",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "revenueConfigContainer#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "revenueConfigContainer": {
+                                "revenueStampId#p": {
+                                    "attributeRef": "documents/0/subDocuments/1/revenueStamp/revenueStampId",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "DROPDOWN"
+                                },
+                                "revenueStampQuantity#p": {
+                                    "attributeRef": "documents/0/subDocuments/1/revenueStamp/revenueStampQuantity",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "INPUT_NUMBER"
+                                }
+                            }
+                        },
+                        "stampUpload#p": {
+                            "attributeRef": "documents/0/subDocuments/1/stampUpload",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "stampUpload": {
+                            "stampUploadEnabled#p": {
+                                "attributeRef": "documents/0/subDocuments/1/stampUpload/stampUploadEnabled",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "stampUploadConfigContainer#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "stampUploadConfigContainer": {
+                                "stampUploadState#p": {
+                                    "attributeRef": "documents/0/subDocuments/1/stampUpload/stampUploadState",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadDenomination#p": {
+                                    "attributeRef": "documents/0/subDocuments/1/stampUpload/stampUploadDenomination",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadFirstPartyName#p": {
+                                    "attributeRef": "documents/0/subDocuments/1/stampUpload/stampUploadFirstPartyName",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadSecondPartyName#p": {
+                                    "attributeRef": "documents/0/subDocuments/1/stampUpload/stampUploadSecondPartyName",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadSerialNumber#p": {
+                                    "attributeRef": "documents/0/subDocuments/1/stampUpload/stampUploadSerialNumber",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadedFile#p": {
+                                    "attributeRef": "documents/0/subDocuments/1/stampUpload/stampUploadedFile",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "FILE_UPLOAD"
+                                }
+                            }
+                        }
+                    }
+                ]
+            },
+            "referenceAttachment#p": {
+                "attributeRef": "documents/0/referenceAttachment",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "CONTAINER"
+            },
+            "referenceAttachment": {
+                "referenceAttachmentEnabled#p": {
+                    "attributeRef": "documents/0/referenceAttachment/referenceAttachmentEnabled",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TOGGLE"
+                },
+                "referenceAttachmentFiles#p": {
+                    "attributeRef": "documents/0/referenceAttachment/referenceAttachmentFiles",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "FILE_UPLOAD"
+                }
+            }
+        },
+        {
+            "uploadDocumentEnabled#p": {
+                "attributeRef": "",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "FILE_UPLOAD"
+            },
+            "selectTemplateSection#p": {
+                "attributeRef": "",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "CONTAINER"
+            },
+            "selectTemplateSection": {
+                "selectTemplateEnabled#p": {
+                    "attributeRef": "",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "BUTTON"
+                }
+            },
+            "subDocuments#p": {
+                "attributeRef": "documents/1/subDocuments",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "SUB_DOCUMENTS_LIST"
+            },
+            "documentName#p": {
+                "attributeRef": "documents/1/documentName",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "TEXT_INPUT"
+            },
+            "irn#p": {
+                "attributeRef": "documents/1/irn",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "TEXT_INPUT"
+            },
+            "documentFolder#p": {
+                "attributeRef": "documents/1/documentFolder",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "CONTAINER"
+            },
+            "documentFolder": {
+                "folderName#p": {
+                    "attributeRef": "documents/1/documentFolder/folderName",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                }
+            },
+            "neslSection#p": {
+                "attributeRef": "",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "CONTAINER"
+            },
+            "neslSection": {
+                "neslEnabled#p": {
+                    "attributeRef": "documents/1/nesl/neslEnabled",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TOGGLE"
+                },
+                "totalNeslSigners#p": {
+                    "attributeRef": "documents/1/nesl/totalNeslSigners",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                },
+                "totalNeslStamps#p": {
+                    "attributeRef": "documents/1/nesl/totalNeslStamps",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                },
+                "totalNeslSecurities#p": {
+                    "attributeRef": "documents/1/nesl/totalNeslSecurities",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                },
+                "totalNeslParties#p": {
+                    "attributeRef": "documents/1/nesl/totalNeslParties",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                },
+                "ebgSection#p": {
+                    "attributeRef": "",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CONTAINER"
+                },
+                "ebgSection": {
+                    "ebgEnabled#p": {
+                        "attributeRef": "documents/1/nesl/ebgEnabled",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "TOGGLE"
+                    }
+                },
+                "stampsPerSubDocument#p": {
+                    "attributeRef": "documents/1/nesl/stampsPerSubDocument",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TOGGLE"
+                },
+                "subDocumentsTable#p": {
+                    "attributeRef": "documents/1/subDocuments",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TABLE"
+                }
+            },
+            "stampsSection#p": {
+                "attributeRef": "",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "CONTAINER"
+            },
+            "stampsSection": {
+                "stampEnabled#p": {
+                    "attributeRef": "documents/1/stamps/stampEnabled",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TOGGLE"
+                },
+                "mergedDocumentStamp#p": {
+                    "attributeRef": "documents/1/stamps/mergedDocumentStamp",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "RADIO_GROUP"
+                },
+                "stampSeries#p": {
+                    "attributeRef": "documents/1/stamps/stampSeries",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CONTAINER"
+                },
+                "stampSeries": {
+                    "stampSeriesEnabled#p": {
+                        "attributeRef": "documents/1/stamps/stampSeries/stampSeriesEnabled",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "TOGGLE"
+                    },
+                    "seriesConfig#p": {
+                        "attributeRef": "documents/1/stamps/stampSeries/seriesConfig",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "CONTAINER_LIST"
+                    },
+                    "addSeriesConfig#p": {
+                        "attributeRef": "documents/1/stamps/stampSeries/seriesConfig",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "BUTTON"
+                    }
+                },
+                "stampGroup#p": {
+                    "attributeRef": "documents/1/stamps/stampGroup",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CONTAINER"
+                },
+                "stampGroup": {
+                    "stampGroupEnabled#p": {
+                        "attributeRef": "documents/1/stamps/stampGroup/stampGroupEnabled",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "TOGGLE"
+                    },
+                    "groupConfigContainer#p": {
+                        "attributeRef": "",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "CONTAINER"
+                    },
+                    "groupConfigContainer": {
+                        "stampGroupId#p": {
+                            "attributeRef": "documents/1/stamps/stampGroup/stampGroupId",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "DROPDOWN"
+                        },
+                        "stampGroupAmount#p": {
+                            "attributeRef": "documents/1/stamps/stampGroup/stampGroupAmount",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "INPUT_NUMBER"
+                        }
+                    }
+                },
+                "revenueStamp#p": {
+                    "attributeRef": "documents/1/stamps/revenueStamp",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CONTAINER"
+                },
+                "revenueStamp": {
+                    "revenueStampEnabled#p": {
+                        "attributeRef": "documents/1/stamps/revenueStamp/revenueStampEnabled",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "TOGGLE"
+                    },
+                    "revenueConfigContainer#p": {
+                        "attributeRef": "",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "CONTAINER"
+                    },
+                    "revenueConfigContainer": {
+                        "revenueStampId#p": {
+                            "attributeRef": "documents/1/stamps/revenueStamp/revenueStampId",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "DROPDOWN"
+                        },
+                        "revenueStampQuantity#p": {
+                            "attributeRef": "documents/1/stamps/revenueStamp/revenueStampQuantity",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "INPUT_NUMBER"
+                        }
+                    }
+                },
+                "stampUpload#p": {
+                    "attributeRef": "documents/1/stamps/stampUpload",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CONTAINER"
+                },
+                "stampUpload": {
+                    "stampUploadEnabled#p": {
+                        "attributeRef": "documents/1/stamps/stampUpload/stampUploadEnabled",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "TOGGLE"
+                    },
+                    "stampUpload#p": {
+                        "attributeRef": "documents/1/stamps/stampUpload/stampUpload",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "CONTAINER"
+                    },
+                    "stampUpload": {
+                        "stampUploadState#p": {
+                            "attributeRef": "documents/1/stamps/stampUpload/stampUpload/stampUploadState",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TEXT_INPUT"
+                        },
+                        "stampUploadDenomination#p": {
+                            "attributeRef": "documents/1/stamps/stampUpload/stampUpload/stampUploadDenomination",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TEXT_INPUT"
+                        },
+                        "stampUploadFirstPartyName#p": {
+                            "attributeRef": "documents/1/stamps/stampUpload/stampUpload/stampUploadFirstPartyName",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TEXT_INPUT"
+                        },
+                        "stampUploadSecondPartyName#p": {
+                            "attributeRef": "documents/1/stamps/stampUpload/stampUpload/stampUploadSecondPartyName",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TEXT_INPUT"
+                        },
+                        "stampUploadSerialNumber#p": {
+                            "attributeRef": "documents/1/stamps/stampUpload/stampUpload/stampUploadSerialNumber",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "TEXT_INPUT"
+                        },
+                        "stampUploadedFile#p": {
+                            "attributeRef": "documents/1/stamps/stampUpload/stampUpload/stampUploadedFile",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "FILE_UPLOAD"
+                        }
+                    }
+                },
+                "subDocumentsStamping#p": {
+                    "attributeRef": "documents/1/subDocuments",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CONTAINER_LIST"
+                },
+                "subDocumentsStamping": [
+                    {
+                        "fileName#p": {
+                            "attributeRef": "documents/1/subDocuments/0/fileName",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "SUB_TEXT"
+                        },
+                        "stampSeries#p": {
+                            "attributeRef": "documents/1/subDocuments/0/stampSeries",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "stampSeries": {
+                            "stampSeriesEnabled#p": {
+                                "attributeRef": "documents/1/subDocuments/0/stampSeries/stampSeriesEnabled",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "seriesConfigContainer#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "seriesConfigContainer": {
+                                "seriesConfig#p": {
+                                    "attributeRef": "documents/1/subDocuments/0/stampSeries/seriesConfig",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "CONTAINER_LIST"
+                                },
+                                "seriesConfig": {
+                                    "stampSeriesId#p": {
+                                        "attributeRef": "documents/1/subDocuments/0/stampSeries/seriesConfig/stampSeriesId",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "DROPDOWN"
+                                    },
+                                    "stampQuantities#p": {
+                                        "attributeRef": "documents/1/subDocuments/0/stampSeries/seriesConfig/stampQuantities",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "INPUT_NUMBER"
+                                    },
+                                    "deleteStampSeries#p": {
+                                        "attributeRef": "",
+                                        "v": true,
+                                        "e": true,
+                                        "m": false,
+                                        "type": "BUTTON"
+                                    }
+                                },
+                                "addSeriesConfig#p": {
+                                    "attributeRef": "documents/1/subDocuments/0/stampSeries/seriesConfig",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "BUTTON"
+                                }
+                            }
+                        },
+                        "stampGroup#p": {
+                            "attributeRef": "documents/1/subDocuments/0/stampGroup",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "stampGroup": {
+                            "stampGroupEnabled#p": {
+                                "attributeRef": "documents/1/subDocuments/0/stampGroup/stampGroupEnabled",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "groupConfigContainer#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "groupConfigContainer": {
+                                "stampGroupId#p": {
+                                    "attributeRef": "documents/1/subDocuments/0/stampGroup/stampGroupId",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "DROPDOWN"
+                                },
+                                "stampGroupAmount#p": {
+                                    "attributeRef": "documents/1/subDocuments/0/stampGroup/stampGroupAmount",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "INPUT_NUMBER"
+                                }
+                            }
+                        },
+                        "revenueStamp#p": {
+                            "attributeRef": "documents/1/subDocuments/0/revenueStamp",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "revenueStamp": {
+                            "revenueStampEnabled#p": {
+                                "attributeRef": "documents/1/subDocuments/0/revenueStamp/revenueStampEnabled",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "revenueConfigContainer#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "revenueConfigContainer": {
+                                "revenueStampId#p": {
+                                    "attributeRef": "documents/1/subDocuments/0/revenueStamp/revenueStampId",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "DROPDOWN"
+                                },
+                                "revenueStampQuantity#p": {
+                                    "attributeRef": "documents/1/subDocuments/0/revenueStamp/revenueStampQuantity",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "INPUT_NUMBER"
+                                }
+                            }
+                        },
+                        "stampUpload#p": {
+                            "attributeRef": "documents/1/subDocuments/0/stampUpload",
+                            "v": true,
+                            "e": true,
+                            "m": false,
+                            "type": "CONTAINER"
+                        },
+                        "stampUpload": {
+                            "stampUploadEnabled#p": {
+                                "attributeRef": "documents/1/subDocuments/0/stampUpload/stampUploadEnabled",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "TOGGLE"
+                            },
+                            "stampUploadConfigContainer#p": {
+                                "attributeRef": "",
+                                "v": true,
+                                "e": true,
+                                "m": false,
+                                "type": "CONTAINER"
+                            },
+                            "stampUploadConfigContainer": {
+                                "stampUploadState#p": {
+                                    "attributeRef": "documents/1/subDocuments/0/stampUpload/stampUploadState",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadDenomination#p": {
+                                    "attributeRef": "documents/1/subDocuments/0/stampUpload/stampUploadDenomination",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadFirstPartyName#p": {
+                                    "attributeRef": "documents/1/subDocuments/0/stampUpload/stampUploadFirstPartyName",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadSecondPartyName#p": {
+                                    "attributeRef": "documents/1/subDocuments/0/stampUpload/stampUploadSecondPartyName",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadSerialNumber#p": {
+                                    "attributeRef": "documents/1/subDocuments/0/stampUpload/stampUploadSerialNumber",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "TEXT_INPUT"
+                                },
+                                "stampUploadedFile#p": {
+                                    "attributeRef": "documents/1/subDocuments/0/stampUpload/stampUploadedFile",
+                                    "v": true,
+                                    "e": true,
+                                    "m": false,
+                                    "type": "FILE_UPLOAD"
+                                }
+                            }
+                        }
+                    }
+                ]
+            },
+            "referenceAttachment#p": {
+                "attributeRef": "documents/1/referenceAttachment",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "CONTAINER"
+            },
+            "referenceAttachment": {
+                "referenceAttachmentEnabled#p": {
+                    "attributeRef": "documents/1/referenceAttachment/referenceAttachmentEnabled",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TOGGLE"
+                },
+                "referenceAttachmentFiles#p": {
+                    "attributeRef": "documents/1/referenceAttachment/referenceAttachmentFiles",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "FILE_UPLOAD"
+                }
+            }
+        }
+    ],
+    "workflowConfig#p": {
+        "attributeRef": "",
+        "v": true,
+        "e": true,
+        "m": false,
+        "type": "CONTAINER"
+    },
+    "workflowConfig": {
+        "pack#p": {
+            "attributeRef": "pack",
+            "v": true,
+            "e": true,
+            "m": false,
+            "type": "CONTAINER"
+        },
+        "pack": {
+            "packDetailsSection#p": {
+                "attributeRef": "",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "ACCORDION"
+            },
+            "packDetailsSection": {
+                "packName#p": {
+                    "attributeRef": "pack/packName",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                },
+                "packIrn#p": {
+                    "attributeRef": "pack/packIrn",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                },
+                "packFolder#p": {
+                    "attributeRef": "pack/packFolder",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CONTAINER"
+                },
+                "packFolder": {
+                    "folderName#p": {
+                        "attributeRef": "pack/packFolder/folderName",
+                        "v": true,
+                        "e": true,
+                        "m": false,
+                        "type": "TEXT_INPUT"
+                    }
+                },
+                "folderId#p": {
+                    "attributeRef": "pack/packFolder/folderId",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "NESTED_LIST"
+                }
+            },
+            "expiryAndDeletionSection#p": {
+                "attributeRef": "",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "ACCORDION"
+            },
+            "expiryAndDeletionSection": {
+                "expiry#p": {
+                    "attributeRef": "pack/expiry",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "TEXT_INPUT"
+                },
+                "autoDelete#p": {
+                    "attributeRef": "pack/autoDelete",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "CHECKBOX"
+                }
+            },
+            "sftpSection#p": {
+                "attributeRef": "",
+                "v": true,
+                "e": true,
+                "m": false,
+                "type": "ACCORDION"
+            },
+            "sftpSection": {
+                "sftpProfile#p": {
+                    "attributeRef": "pack/sftpProfile",
+                    "v": true,
+                    "e": true,
+                    "m": false,
+                    "type": "DROPDOWN"
+                }
+            }
+        }
+    },
+    "createScreen#p": {
+        "v": true
+    },
+    "inviteScreen#p": {
+        "v": true
+    },
+    "finaliseScreen#p": {
+        "v": true
+    }
+},
+    "workflowData": {
+      "documents": [
+        {
+          "id": "a123jda2",
+          "documentName": "Document 1",
+          "subDocuments": [
+            {
+              "id": "c6ee12e4",
+              "mediaId": "83dfbd92-f671-4b5a-8957-d93d4247de9a",
+              "fileName": "thematic-research-virtual-reality-2021",
+              "fileType": "application/pdf",
+              "fileSize": 2013772,
+              "numberOfSubDocNeSLStamps": 0,
+              "stampSeries": {
+                "stampSeriesEnabled": false,
+                "seriesConfig": [
+                  {
+                    "stampSeriesId": "",
+                    "stateName": "",
+                    "stampQuantities": 0
+                  }
+                ]
+              },
+              "stampGroup": {
+                "stampGroupEnabled": false,
+                "stampGroupId": "",
+                "stampGroupAmount": 0
+              },
+              "revenueStamp": {
+                "revenueStampEnabled": false,
+                "revenueStampId": "",
+                "revenueStampQuantity": 0
+              },
+              "stampUpload": {
+                "stampUploadEnabled": false,
+                "stampUploadState": "",
+                "stampUploadDenomination": 0,
+                "stampUploadFirstPartyName": "",
+                "stampUploadSecondPartyName": "",
+                "stampUploadSerialNumber": "",
+                "stampUploadedFile": {
+                  "mediaId": "",
+                  "fileName": "",
+                  "fileSize": "",
+                  "fileType": ""
+                }
+              },
+              "coordinates": [],
+              "templateFieldsMappingId": ""
+            }
+          ],
+          "stamps": {
+            "mergedDocumentStamp": true,
+            "stampSeries": {
+              "stampSeriesEnabled": true,
+              "seriesConfig": [
+                {
+                  "stampQuantities": 2,
+                  "stampSeriesId": "02"
+                }
+              ]
+            },
+            "stampEnabled": true,
+            "stampUpload": {
+              "stampUploadEnabled": false,
+              "stampUploadState": "",
+              "stampUploadDenomination": 0,
+              "stampUploadFirstPartyName": "",
+              "stampUploadSecondPartyName": "",
+              "stampUploadSerialNumber": "",
+              "stampUploadedFile": {
+                "mediaId": "",
+                "fileName": "",
+                "fileSize": "",
+                "fileType": ""
+              }
+            },
+            "stampGroup": {
+              "stampGroupEnabled": false,
+              "stampGroupId": "",
+              "stampGroupAmount": 0
+            },
+            "revenueStamp": {
+              "revenueStampEnabled": false,
+              "revenueStampId": "",
+              "revenueStampQuantity": 0
+            }
+          },
+          "irn": "",
+          "documentFolder": {
+            "folderId": "",
+            "folderName": ""
+          },
+          "referenceAttachment": {
+            "referenceAttachmentEnabled": false,
+            "referenceAttachmentName": "",
+            "referenceAttachmentFiles": [
+              {
+                "id": "00f93a6b",
+                "mediaId": "65dcbbd7-0763-4993-85ce-c8fd0be16bd4",
+                "fileName": "thematic-research-virtual-reality-2021",
+                "fileType": "application/pdf",
+                "fileSize": 2013772
+              }
+            ]
+          }
+        }
+      ],
+      "invitees":{
+        "inviteeCards": [
+          {
+            "id": "a012j123",
+            "inviteeCard": {
+              "inviteeType": "signer",
+              "inviteeDetails": [
+                {
+                  "id": "j123jajs",
+                  "inviteeSigningLevel": 1,
+                  "inviteeName": "Ronit",
+                  "inviteeEmail": "ron@leegality.com",
+                  "inviteeType": "",
+                  "inviteeNumber": "",
+                  "inviteeLabel": "",
+                  "inviteeWhatsAppMandatoryNotifs": false
+                }
+              ],
+              "inviteeSettings": {
+                "manageInviteInteractions": {
+                  "supportingDoc": [
+                    {
+                      "supportingDocName": "",
+                      "supportingDocFormat": "JPEG",
+                      "supportingDocSize": 0
+                    }
+                  ],
+                  "baseUrl": "",
+                  "redirectUrl": "",
+                  "enableSupportingDoc": false,
+                  "allowViewingSupportingDocs": false,
+                  "enableLocalLanguage": false,
+                  "languageDefaultVsSignerSelect": false,
+                  "localLanguageChooseDefault": "Fix language list",
+                  "enableCustomMessage": false,
+                  "customMessageInput": "",
+                  "enableRejection": false,
+                  "enforceRejectionMessage": false,
+                  "enableWelcomeScreen": false,
+                  "welcomeScreenProfile": ""
+                },
+                "notifications": {
+                  "enableEmailNotifications": false,
+                  "enableSmsNotifications": false,
+                  "enableWhatsappNotifications": false
+                },
+                "securityOptions": {
+                  "oneFa": false,
+                  "twoFa": false,
+                  "docDownloadLinkWithOtp": false,
+                  "enableGps": false,
+                  "gpsEnableAccuracyBasedRestriction": false,
+                  "gpsAccuracyThreshold": "",
+                  "gpsEnableLocationBasedRestrictions": false,
+                  "gpsLocationLatitude": "",
+                  "gpsLocationLongitude": "",
+                  "gpsLocationPermissibleRadius": "",
+                  "faceCapture": false,
+                  "faceCaptureLiveliness": false,
+                  "smartUserLiveliness": "",
+                  "smartUserLivelinessRetryAttempts": 0,
+                  "faceCaptureMatch": false,
+                  "faceMatchImage": {
+                    "fileName": "",
+                    "fileSize": 0,
+                    "fileType": "JPG",
+                    "mediaId": ""
+                  },
+                  "faceMatchRetryAttempts": 0,
+                  "maskContactDetails": false
+                },
+                "contactBook": {
+                  "addInviteeToContactBook": false,
+                  "inviteeLabel": ""
+                },
+                "certificateVerification": {
+                  "aadhaarVerifyCertificateDetails": [
+                    {}
+                  ],
+                  "cloudDscVerifyCertificateDetails": [
+                    {}
+                  ],
+                  "dscVerifyCertificateDetails": [
+                    {}
+                  ]
+                },
+                "reviewer": {
+                  "reviewerResponseInAuditTrail": false,
+                  "requireOtpForReview": false
+                }
+              },
+              "combinations": [
+                {
+                  "id": "k234j234",
+                  "assignedDocuments": [
+                    {
+                      "documentReference": "/documents/0",
+                      "role": "signer",
+                      "id": "bedf059a"
+                    }
+                  ],
+                  "combinationSettings": {
+                    "webhooks": {
+                      "successWebhook": "",
+                      "errorWebhook": "",
+                      "webhookVersion": "",
+                      "webhookProfileId": ""
+                    },
+                    "customConsents": {
+                      "enableCustomConsent": false,
+                      "customConsentInput": ""
+                    },
+                    "paymentCollect": {
+                      "enablePaymentCollect": false,
+                      "paymentProfile": "",
+                      "paymentAmount": 0,
+                      "customMessagePaymentPage": ""
+                    },
+                    "signatureAppearance": {
+                      "allowEditingNameInSigningJourney": false,
+                      "displayNameInSignatureAppearances": false,
+                      "requireOrgSeal": false,
+                      "orgNameInSeal": "",
+                      "orgSealType": "Fixed values"
+                    },
+                    "esignTypes": {
+                      "aadharEsign": {
+                        "aadharEsignEnabled": false,
+                        "addharEsignConfig": {
+                          "aadhaarOtp": false,
+                          "aadhaarBio": false,
+                          "aadhaarIris": false,
+                          "aadhaarFace": false,
+                          "aadhaarVerifyCertificateDetails": false,
+                          "aadhaarVerifyName": false,
+                          "aadhaarSmartNameVerify": false,
+                          "aadhaarVerifyYob": 0,
+                          "aadhaarVerifyState": "",
+                          "aadhaarVerifyPincode": 0,
+                          "aadhaarVerifyGender": "male",
+                          "aadhaarSetMaxRetryAttempts": false,
+                          "aadhaarMaxRetryAttempts": 0
+                        }
+                      },
+                      "virtualEsign": {
+                        "virtualEsignEnabled": true,
+                        "virtualEsignConfig": {
+                          "virtualDrawSignature": true,
+                          "virtualSelect": false,
+                          "virtualFingerprint": false,
+                          "virtualSignUpload": false
+                        }
+                      },
+                      "dscToken": {
+                        "enableDscToken": false,
+                        "dscTokenConfig": {
+                          "dscVerifyCertificateDetails": false,
+                          "dscVerifyName": false,
+                          "dscSmartNameVerify": false,
+                          "dscVerifyYob": 0,
+                          "dscVerifyState": "",
+                          "dscVerifyPincode": 0,
+                          "dscVerifyGender": "Fixed value"
+                        }
+                      },
+                      "automatedEsign": {
+                        "enableAutomatedSign": false,
+                        "automatedSignConfig": {
+                          "automatedSignProfile": "",
+                          "automatedSignPassword": ""
+                        }
+                      },
+                      "docSign": {
+                        "enableDocSigner": false
+                      },
+                      "cloudDsc": {
+                        "enableCloudDsc": false,
+                        "cloudDscConfig": {
+                          "cloudDscFixSignerId": false,
+                          "cloudDscSignerIdMobileNumber": "",
+                          "cloudDscSignerIdPan": "",
+                          "cloudDscSignerIdInput": "",
+                          "cloudDscVerifyCertificateDetails": false,
+                          "cloudDscVerifyName": false,
+                          "cloudDscSmartNameVerify": false,
+                          "cloudDscVerifyYob": 0,
+                          "cloudDscVerifyState": "",
+                          "cloudDscVerifyPincode": 0,
+                          "cloudDscVerifyGender": "male"
+                        }
+                      },
+                      "quickSign": {
+                        "enableQuickSign": false,
+                        "quickSignConfig": {
+                          "quickSignDraw": false,
+                          "quickSignAutoGenerate": false,
+                          "quickSignFingerprint": false,
+                          "quickSignUpload": false
+                        }
+                      },
+                      "visualSign": {
+                        "enableVisualSign": false,
+                        "visualSignConfig": {
+                          "visualSignUpload": false,
+                          "visualSignDraw": false,
+                          "visualSignAutoGenerate": false,
+                          "visualSignFingerprint": false
+                        }
+                      },
+                      "nesl": {
+                        "enableNeslSign": false
+                      }
+                    },
+                    "eSignPrioritisation": {
+                      "prioritiseAadhaarForInvitee": false,
+                      "orderLevelRetryCount": false,
+                      "prioritisationOtpRetryAttempts": 0,
+                      "prioritisationOtpOrder": 0,
+                      "prioritisationBioRetryAttempts": 0,
+                      "prioritisationBioOrder": 0,
+                      "prioritisationIrisRetryAttempts": 0,
+                      "prioritisationIrisOrder": 0,
+                      "prioritisationFaceAuthRetryAttempts": 0,
+                      "prioritisationFaceAuthOrder": 0
+                    },
+                    "reviewer": {
+                      "reviewerResponseInAuditTrail": false,
+                      "requireOtpForReview": false
+                    }
+                  }
+                }
+              ],
+              "inviteeSigningLevel": 0,
+              "inviteeGroupName": "",
+              "inviteeGroupThreshold": 0,
+              "inviteeDocumentCombinationEnabled": false
+            }
+          }
+        ],
+        "setSigningOrder": false,
+        "preventChangesToSigningOrder": false,
+        "inviteeCCCards": [
+          {
+            "inviteeCCCard":
+            {
+              "ccEmail":"ronit@leegality.com",
+              "ccSettings":
+              {
+                "ccAddInviteeToContactBook":null,
+                "ccCompletionNotifications":null,
+                "ccInviteeLabel":"",
+                "ccSigningNotifications":null,
+                "ccSendSigningLink":null,
+                "ccRecordDetailsInAuditTrail":null,
+                "ccShareDocumentAndAuditTrail":null,
+                "ccInvitationNotifications":null,
+                "ccFailureNotifications":null
+                },
+                "ccName":"Ronit"
+                },
+                "id":"832ffba2"
+              }
+        ]
+      },
+      "pack": {
+        "packName": "31214",
+        "packIrn": "",
+        "packFolder": {
+          "folderId": "",
+          "folderName": ""
+        },
+        "expiry": 0,
+        "autoDelete": false,
+        "sftpProfile": "",
+        "brandingProfile": ""
+      }
+    }
+}
