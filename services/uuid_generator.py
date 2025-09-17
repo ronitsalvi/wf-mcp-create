@@ -20,12 +20,13 @@ class UUIDGenerator:
     def process_workflow_payload(payload: Dict[str, Any]) -> Dict[str, Any]:
         """
         Process workflow payload and generate UUIDs for all ID fields
+        Now includes comprehensive reference resolution for documentReference patterns
         
         Args:
             payload: Dictionary containing dynamicProperties and workflowData
             
         Returns:
-            Processed payload with UUIDs generated
+            Processed payload with UUIDs generated and references resolved
         """
         try:
             logger.info('🆔 Processing workflow payload for UUID generation...')
@@ -33,16 +34,26 @@ class UUIDGenerator:
             # Deep copy to avoid modifying original
             processed_payload = copy.deepcopy(payload)
             
-            # Process workflow data
+            # Initialize ID mapping for tracking changes
+            id_mapping = {}
+            
+            # Process workflow data with mapping collection
             if 'workflowData' in processed_payload and processed_payload['workflowData']:
-                processed_payload['workflowData'] = UUIDGenerator._process_object(
-                    processed_payload['workflowData']
+                processed_payload['workflowData'] = UUIDGenerator._process_object_with_mapping(
+                    processed_payload['workflowData'], id_mapping
+                )
+            
+            # Phase 2: Update all document references using the mapping
+            if id_mapping:
+                logger.info(f'🔗 Updating document references with {len(id_mapping)} ID mappings...')
+                processed_payload['workflowData'] = UUIDGenerator._update_document_references(
+                    processed_payload['workflowData'], id_mapping
                 )
             
             # Dynamic properties typically don't need UUID generation for their structure
             # but we'll keep them as-is
             
-            logger.info('✅ UUID generation completed')
+            logger.info('✅ UUID generation and reference resolution completed')
             return processed_payload
             
         except Exception as e:
@@ -85,10 +96,60 @@ class UUIDGenerator:
         return obj
     
     @staticmethod
+    def _process_object_with_mapping(obj: Union[Dict, List, Any], id_mapping: Dict[str, str]) -> Union[Dict, List, Any]:
+        """
+        Recursively process objects and arrays to generate UUIDs for ID fields
+        Collects mapping of old IDs to new UUIDs for reference resolution
+        
+        Args:
+            obj: Object to process (dict, list, or primitive)
+            id_mapping: Dictionary to collect old_id -> new_uuid mappings
+            
+        Returns:
+            Processed object with UUIDs generated
+        """
+        if isinstance(obj, list):
+            return [UUIDGenerator._process_object_with_mapping(item, id_mapping) for item in obj]
+        
+        if isinstance(obj, dict):
+            processed = {}
+            
+            for key, value in obj.items():
+                if key == 'id' and UUIDGenerator._should_replace_id(value):
+                    # Generate UUID for ID fields that need replacement
+                    new_uuid = str(uuid.uuid4())
+                    processed[key] = new_uuid
+                    
+                    # Collect mapping for reference resolution
+                    if isinstance(value, str) and value:
+                        id_mapping[value] = new_uuid
+                        logger.debug(f'🔗 ID mapping: {value} -> {new_uuid}')
+                        
+                elif key == 'workflowContextId' and UUIDGenerator._should_replace_id(value):
+                    # Special handling for workflowContextId
+                    new_uuid = str(uuid.uuid4())
+                    processed[key] = new_uuid
+                    
+                    # Collect mapping for reference resolution
+                    if isinstance(value, str) and value:
+                        id_mapping[value] = new_uuid
+                        
+                elif isinstance(value, (dict, list)):
+                    # Recursively process nested objects
+                    processed[key] = UUIDGenerator._process_object_with_mapping(value, id_mapping)
+                else:
+                    # Keep other values as-is
+                    processed[key] = value
+            
+            return processed
+        
+        return obj
+    
+    @staticmethod
     def _should_replace_id(value: Any) -> bool:
         """
         Determine if an ID value should be replaced with a UUID
-        For generic approach, preserve meaningful placeholder IDs like document1, invitee1, signer1
+        Now replaces ALL placeholder IDs to enable proper reference resolution
         
         Args:
             value: The ID value to check
@@ -100,11 +161,13 @@ class UUIDGenerator:
             return True
         
         if isinstance(value, str):
-            # Preserve generic placeholders like document1, document2, invitee1, invitee2, signer1, signer2
-            if any(value.startswith(prefix) for prefix in ['document', 'invitee', 'signer']):
-                return False
+            # Replace ALL placeholder IDs including document1, invitee1, signer1, etc.
+            # This enables proper reference resolution in documentReference fields
+            placeholder_prefixes = ['document', 'invitee', 'signer', 'detail', 'combination', 'uuid', 'id']
+            if any(value.startswith(prefix) for prefix in placeholder_prefixes):
+                return True
             
-            # Replace only generic placeholder values
+            # Replace generic placeholder values
             placeholder_values = {'uuid', 'id'}
             return value.lower() in placeholder_values
         
@@ -153,6 +216,88 @@ class UUIDGenerator:
             return True
         except (ValueError, TypeError):
             return False
+    
+    @staticmethod
+    def _update_document_references(obj: Union[Dict, List, Any], id_mapping: Dict[str, str]) -> Union[Dict, List, Any]:
+        """
+        Update all document reference patterns in the workflow data
+        Handles multiple reference types: documentReference, documentId, documentPath, etc.
+        
+        Args:
+            obj: Object to process (dict, list, or primitive)
+            id_mapping: Dictionary mapping old_id -> new_uuid
+            
+        Returns:
+            Object with all document references updated to use UUIDs
+        """
+        if isinstance(obj, list):
+            return [UUIDGenerator._update_document_references(item, id_mapping) for item in obj]
+        
+        if isinstance(obj, dict):
+            processed = {}
+            
+            for key, value in obj.items():
+                if isinstance(value, str):
+                    # Update string values that contain document references
+                    updated_value = UUIDGenerator._resolve_reference_patterns(value, id_mapping)
+                    processed[key] = updated_value
+                elif isinstance(value, (dict, list)):
+                    # Recursively process nested objects
+                    processed[key] = UUIDGenerator._update_document_references(value, id_mapping)
+                else:
+                    # Keep other values as-is
+                    processed[key] = value
+            
+            return processed
+        
+        return obj
+    
+    @staticmethod
+    def _resolve_reference_patterns(value: str, id_mapping: Dict[str, str]) -> str:
+        """
+        Resolve document reference patterns in string values
+        Handles patterns like:
+        - /documents/document1 -> /documents/{uuid}
+        - document1 -> {uuid} (for direct ID references)
+        
+        Args:
+            value: String value to process
+            id_mapping: Dictionary mapping old_id -> new_uuid
+            
+        Returns:
+            String with resolved references
+        """
+        import re
+        
+        updated_value = value
+        
+        # Pattern 1: /documents/{old_id} -> /documents/{new_uuid}
+        for old_id, new_uuid in id_mapping.items():
+            # Handle /documents/document1 pattern
+            pattern = f"/documents/{old_id}"
+            if pattern in updated_value:
+                replacement = f"/documents/{new_uuid}"
+                updated_value = updated_value.replace(pattern, replacement)
+                logger.debug(f'🔗 Updated reference: {pattern} -> {replacement}')
+        
+        # Pattern 2: Direct ID references (document1 -> uuid)
+        for old_id, new_uuid in id_mapping.items():
+            # Only replace if it's an exact match to avoid partial replacements
+            if updated_value == old_id:
+                updated_value = new_uuid
+                logger.debug(f'🔗 Updated direct reference: {old_id} -> {new_uuid}')
+                break
+        
+        # Pattern 3: Path references containing document IDs
+        # Handle patterns like /documents/document1/subDocuments/...
+        for old_id, new_uuid in id_mapping.items():
+            pattern = f"/documents/{old_id}/"
+            if pattern in updated_value:
+                replacement = f"/documents/{new_uuid}/"
+                updated_value = updated_value.replace(pattern, replacement)
+                logger.debug(f'🔗 Updated path reference: {pattern} -> {replacement}')
+        
+        return updated_value
     
     @staticmethod
     def replace_specific_fields(data: Dict[str, Any], field_paths: List[str]) -> Dict[str, Any]:
