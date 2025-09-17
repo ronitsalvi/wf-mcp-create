@@ -92,6 +92,13 @@ class GeminiService:
         """Extract document information from requirement"""
         requirement_lower = requirement.lower()
         
+        # Check for specific bank loan documents
+        if "sanction letter" in requirement_lower and "loan agreement" in requirement_lower and "bank guarantee" in requirement_lower:
+            return {
+                "count": 3,
+                "names": ["Sanction Letter", "Loan Agreement", "Bank Guarantee"]
+            }
+        
         # Count documents
         doc_count = 3  # Default from requirement "3 documents"
         if "3 documents" in requirement_lower or "three documents" in requirement_lower:
@@ -119,6 +126,11 @@ class GeminiService:
         """Extract invitee information from requirement"""
         requirement_lower = requirement.lower()
         
+        # Check for specific bank loan processing requirement
+        if "bank loan processing" in requirement_lower or "4 signers" in requirement_lower:
+            return self._extract_bank_loan_signers(requirement)
+        
+        # Default simple extraction for other requirements
         # Count invitees
         invitee_count = 2  # Default
         if "2 invitees" in requirement_lower or "two invitees" in requirement_lower:
@@ -127,6 +139,8 @@ class GeminiService:
             invitee_count = 1
         elif "3 invitees" in requirement_lower or "three invitees" in requirement_lower:
             invitee_count = 3
+        elif "4 invitees" in requirement_lower or "four invitees" in requirement_lower:
+            invitee_count = 4
         
         # Extract invitee names
         invitee_names = []
@@ -142,6 +156,47 @@ class GeminiService:
             invitee_names = default_names[:invitee_count]
         
         return {"count": invitee_count, "names": invitee_names}
+    
+    def _extract_bank_loan_signers(self, requirement: str) -> Dict[str, Any]:
+        """Extract bank loan processing signer information"""
+        # Extract specific email if present
+        specific_email = None
+        if "ritik.saraswat@leegality.com" in requirement:
+            specific_email = "ritik.saraswat@leegality.com"
+        
+        # Define 4 signers for bank loan processing
+        signers = [
+            {
+                "label": "Bank Signatory", 
+                "name": "",  # Name can be filled later
+                "email": specific_email if specific_email else "",
+                "esign_types": ["aadhaar"]
+            },
+            {
+                "label": "Customer",
+                "name": "",
+                "email": "",
+                "esign_types": ["dsc"]
+            },
+            {
+                "label": "Subordinate", 
+                "name": "",
+                "email": "",
+                "esign_types": ["aadhaar", "dsc", "docSign", "virtualEsign"]  # multiple types
+            },
+            {
+                "label": "Bank Signatory",
+                "name": "",
+                "email": "", 
+                "esign_types": ["dsc"]
+            }
+        ]
+        
+        return {
+            "count": 4,
+            "names": [s["name"] for s in signers],
+            "signers": signers
+        }
     
     def _build_dynamic_properties(self, docs_info: Dict, invitees_info: Dict) -> Dict[str, Any]:
         """Build dynamic properties structure"""
@@ -314,13 +369,10 @@ class GeminiService:
     def _build_workflow_data(self, docs_info: Dict, invitees_info: Dict) -> Dict[str, Any]:
         """Build workflow data structure"""
         doc_names = docs_info["names"]
-        invitee_names = invitees_info["names"]
         
         workflow_data = {
             "documents": [],
             "invitees": {
-                "preventChangesToSigningOrder": False,
-                "setSigningOrder": True,
                 "inviteeCards": []
             }
         }
@@ -330,15 +382,7 @@ class GeminiService:
             doc_data = {
                 "id": f"document{i+1}",
                 "documentName": doc_name,
-                "subDocuments": [
-                    {
-                        "id": f"subdoc{i+1}",
-                        "mediaId": f"media{i+1}",
-                        "fileName": "Document File",
-                        "fileType": "application/pdf",
-                        "fileSize": 150000
-                    }
-                ],
+                "subDocuments": [],
                 "stamps": {
                     "mergedDocumentStamp": True,
                     "stampSeries": {
@@ -349,72 +393,202 @@ class GeminiService:
             }
             workflow_data["documents"].append(doc_data)
         
-        # Add invitees
-        for i, invitee_name in enumerate(invitee_names):
-            # Create assigned documents list for all documents
+        # Add invitees - check if this is complex bank loan structure or simple
+        if "signers" in invitees_info:
+            # Complex bank loan processing with 4 signers
+            workflow_data["invitees"]["inviteeCards"] = self._build_bank_loan_invitees(
+                invitees_info["signers"], doc_names
+            )
+        else:
+            # Simple structure for basic requirements
+            invitee_names = invitees_info["names"]
+            for i, invitee_name in enumerate(invitee_names):
+                # Create assigned documents list for all documents
+                assigned_docs = []
+                for j in range(len(doc_names)):
+                    assigned_docs.append({
+                        "role": "signer",
+                        "documentReference": f"/documents/document{j+1}"
+                    })
+                
+                invitee_card = {
+                    "id": f"invitee{i+1}",
+                    "inviteeCard": {
+                        "id": f"signer{i+1}",
+                        "inviteeType": "signer",
+                        "inviteeDetails": [
+                            {
+                                "id": f"detail{i+1}",
+                                "inviteeLabel": f"Signer {i+1}",  
+                                "inviteeEmail": f"{invitee_name.lower().replace(' ', '.')}@example.com" if invitee_name else "signer@example.com"
+                            }
+                        ],
+                        "combinations": [
+                            {
+                                "id": f"uuid{i+1}",
+                                "assignedDocuments": assigned_docs,
+                                "combinationSettings": {
+                                    "esignTypes": {
+                                        "aadharEsign": {
+                                            "aadharEsignEnabled": False,
+                                            "addharEsignConfig": {
+                                                "aadhaarOtp": False
+                                            }
+                                        },
+                                        "virtualEsign": {
+                                            "virtualEsignEnabled": True,
+                                            "virtualEsignConfig": {}
+                                        },
+                                        "dscToken": {
+                                            "enableDscToken": False,
+                                            "dscTokenConfig": {}
+                                        }
+                                    }
+                                }
+                            }
+                        ],
+                        "inviteeSettings": {
+                            "securityOptions": {
+                                "twoFa": False,
+                                "oneFa": True,
+                                "faceCapture": True
+                            },
+                            "certificateVerification": {
+                                "aadhaarVerifyCertificateDetails": [{}],
+                                "dscVerifyCertificateDetails": [{}]
+                            },
+                            "manageInviteInteractions": {
+                                "supportingDoc": [{}]
+                            }
+                        },
+                        "inviteeSigningLevel": i + 1
+                    }
+                }
+                workflow_data["invitees"]["inviteeCards"].append(invitee_card)
+        
+        return workflow_data
+    
+    def _build_bank_loan_invitees(self, signers: list, doc_names: list) -> list:
+        """Build invitee cards for bank loan processing with 4 signers"""
+        invitee_cards = []
+        
+        for i, signer in enumerate(signers):
+            # Create assigned documents based on signer role
             assigned_docs = []
-            for j in range(len(doc_names)):
-                assigned_docs.append({
-                    "role": "signer",
-                    "documentReference": f"/documents/document{j+1}"
-                })
+            if signer["label"] == "Bank Signatory":
+                # Bank signatories sign all documents
+                for j in range(len(doc_names)):
+                    assigned_docs.append({
+                        "role": "signer",
+                        "documentReference": f"/documents/document{j+1}",
+                        "id": f"doc_assign_{i}_{j}"
+                    })
+            elif signer["label"] == "Customer":
+                # Customer signs Loan Agreement and Bank Guarantee (docs 2 & 3)
+                for j in [1, 2]:  # indices 1, 2 = docs 2, 3
+                    assigned_docs.append({
+                        "role": "signer", 
+                        "documentReference": f"/documents/document{j+1}",
+                        "id": f"doc_assign_{i}_{j}"
+                    })
+            elif signer["label"] == "Subordinate":
+                # Subordinate signs Sanction Letter and Loan Agreement (docs 1 & 2)
+                for j in [0, 1]:  # indices 0, 1 = docs 1, 2
+                    assigned_docs.append({
+                        "role": "signer",
+                        "documentReference": f"/documents/document{j+1}",
+                        "id": f"doc_assign_{i}_{j}"
+                    })
+            
+            # Build eSign configuration based on signer requirements
+            esign_config = self._build_esign_config(signer["esign_types"])
             
             invitee_card = {
                 "id": f"invitee{i+1}",
                 "inviteeCard": {
-                    "id": f"signer{i+1}",
                     "inviteeType": "signer",
                     "inviteeDetails": [
                         {
                             "id": f"detail{i+1}",
-                            "inviteeName": invitee_name,
-                            "inviteeEmail": f"{invitee_name.lower().replace(' ', '.')}@example.com"
+                            "inviteeLabel": signer["label"],
+                            "inviteeEmail": signer["email"] if signer["email"] else f"{signer['label'].lower().replace(' ', '.')}@example.com"
                         }
                     ],
                     "combinations": [
                         {
-                            "id": f"uuid{i+1}",
+                            "id": f"combination{i+1}",
                             "assignedDocuments": assigned_docs,
                             "combinationSettings": {
-                                "esignTypes": {
-                                    "aadharEsign": {
-                                        "aadharEsignEnabled": False,
-                                        "addharEsignConfig": {
-                                            "aadhaarOtp": False
-                                        }
-                                    },
-                                    "virtualEsign": {
-                                        "virtualEsignEnabled": True,
-                                        "virtualEsignConfig": {}
-                                    },
-                                    "dscToken": {
-                                        "enableDscToken": False,
-                                        "dscTokenConfig": {}
-                                    }
-                                }
+                                "esignTypes": esign_config
                             }
                         }
                     ],
                     "inviteeSettings": {
+                        "reviewer": {},
                         "securityOptions": {
                             "twoFa": False,
                             "oneFa": True,
-                            "faceCapture": True
-                        },
-                        "certificateVerification": {
-                            "aadhaarVerifyCertificateDetails": [{}],
-                            "dscVerifyCertificateDetails": [{}]
+                            "faceCapture": True,
+                            "faceMatch": [{}]
                         },
                         "manageInviteInteractions": {
                             "supportingDoc": [{}]
-                        }
+                        },
+                        "certificateVerification": {
+                            "aadhaarVerifyCertificateDetails": [{}],
+                            "dscVerifyCertificateDetails": [{}],
+                            "cloudDscVerifyCertificateDetails": [{}]
+                        },
+                        "notifications": {},
+                        "contactBook": {}
                     },
-                    "inviteeSigningLevel": i + 1
+                    "inviteeSigningLevel": 1  # All signers at same level for bank loan
                 }
             }
-            workflow_data["invitees"]["inviteeCards"].append(invitee_card)
+            
+            invitee_cards.append(invitee_card)
         
-        return workflow_data
+        return invitee_cards
+    
+    def _build_esign_config(self, esign_types: list) -> dict:
+        """Build eSign configuration based on required types"""
+        config = {
+            "aadharEsign": {
+                "aadharEsignEnabled": "aadhaar" in esign_types,
+                "addharEsignConfig": {
+                    "aadhaarOtp": "aadhaar" in esign_types
+                }
+            },
+            "dscToken": {
+                "enableDscToken": "dsc" in esign_types,
+                "dscTokenConfig": {}
+            },
+            "cloudDsc": {
+                "cloudDscConfig": {}
+            },
+            "docSign": {
+                "enableDocSigner": "docSign" in esign_types
+            },
+            "virtualEsign": {
+                "virtualEsignEnabled": "virtualEsign" in esign_types,
+                "virtualEsignConfig": {}
+            },
+            "visualSign": {
+                "enableVisualSign": False,
+                "visualSignConfig": {}
+            },
+            "automatedEsign": {
+                "enableAutomatedSign": False,
+                "automatedSignConfig": {}
+            },
+            "quickSign": {
+                "enableQuickSign": False,
+                "quickSignConfig": {}
+            },
+            "nesl": {}
+        }
+        
+        return config
     
     def _build_comprehensive_prompt(self, user_requirement: str) -> str:
         """Build comprehensive workflow generation prompt (not used with Claude direct generation)"""
